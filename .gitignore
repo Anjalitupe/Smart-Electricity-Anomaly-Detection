@@ -1,0 +1,37 @@
+# Python Virtual Environments & Bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets, Credentials & Environment Files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# Local SQLite Databases & User Data (Never upload private user accounts/logs)
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+smartenergy.db*
+
+# Large Raw Dataset (133 MB - exceeds GitHub 100 MB limit; see README for download)
+data/*.txt
+data/*.csv
+
+# Local Backups, Temp Files & OS Artifacts
+backups/
+app_original_backup.py
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
